@@ -23,7 +23,7 @@
 	<properties>
 		<java.version>25</java.version>
 		<avro.version>1.12.1</avro.version>
-		<kafka.version>4.3.1</kafka.version>
+		<kafka.version>4.3.2</kafka.version>
 		<openapi.version>3.0.3</openapi.version>
 		<confluent.version>8.3.0</confluent.version>
 	</properties>
